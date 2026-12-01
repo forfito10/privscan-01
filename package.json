@@ -1,0 +1,21 @@
+{
+  "name": "privscan",
+  "version": "1.0.0",
+  "description": "PrivScan — private secret-leak scanner agent on Terminal 3",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/privscan.test.js",
+    "demo": "node src/cli.js demo",
+    "t3n-check": "node src/cli.js t3n-check"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.44.1"
+  },
+  "bin": {
+    "privscan": "src/cli.js"
+  }
+}
